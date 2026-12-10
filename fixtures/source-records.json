@@ -1,0 +1,106 @@
+[
+  [
+    "register-plate",
+    {
+      "record_id": "ST-L3",
+      "serial": "L3-191",
+      "lines": 14,
+      "columns": 25,
+      "period": "ming",
+      "state": "open"
+    }
+  ],
+  [
+    "log-rubbing",
+    {
+      "record_id": "R-P4",
+      "plate": "ST-L3",
+      "matrix": "MATRIX-D",
+      "line_first": 4,
+      "line_last": 12,
+      "quality": 80,
+      "state": "public"
+    }
+  ],
+  [
+    "log-rubbing",
+    {
+      "record_id": "R-P4bis",
+      "plate": "ST-L3",
+      "matrix": "MATRIX-D",
+      "line_first": 4,
+      "line_last": 12,
+      "quality": 72,
+      "state": "public"
+    }
+  ],
+  [
+    "log-rubbing",
+    {
+      "record_id": "R-T2",
+      "plate": "ST-L3",
+      "matrix": "MATRIX-V",
+      "line_first": 4,
+      "line_last": 12,
+      "quality": 77,
+      "state": "public"
+    }
+  ],
+  [
+    "enter-transcription",
+    {
+      "record_id": "READ-C",
+      "copy": "R-P4",
+      "line": 7,
+      "column_no": 8,
+      "glyph": "榮",
+      "certainty": 76,
+      "orientation": "upright"
+    }
+  ],
+  [
+    "enter-transcription",
+    {
+      "record_id": "READ-D",
+      "copy": "R-P4bis",
+      "line": 7,
+      "column_no": 8,
+      "glyph": "榮",
+      "certainty": 99,
+      "orientation": "upright"
+    }
+  ],
+  [
+    "enter-transcription",
+    {
+      "record_id": "READ-E",
+      "copy": "R-T2",
+      "line": 7,
+      "column_no": 8,
+      "glyph": "營",
+      "certainty": 79,
+      "orientation": "upright"
+    }
+  ],
+  [
+    "open-glyph-ticket",
+    {
+      "record_id": "TKT-8",
+      "plate": "ST-L3",
+      "line": 7,
+      "column_no": 8,
+      "mask": "????",
+      "minimum_quality": 60
+    }
+  ],
+  [
+    "file-glyph-review",
+    {
+      "record_id": "V-17",
+      "ticket": "TKT-8",
+      "compose": "literals",
+      "source_count": 2,
+      "reviewed_by": "微芒"
+    }
+  ]
+]
